@@ -1,5 +1,7 @@
 # Fleet
 
+> **Retired (2026-12-21).** This repository is no longer maintained. The Fleet plan, roadmap and decisions now live in [`SevenSeasWindward/fleet`](https://github.com/SevenSeasWindward/fleet). Component work continues in [`logrusbox/vincent`](https://github.com/logrusbox/vincent) and [`logrusbox/cic-station`](https://github.com/logrusbox/cic-station). The text below is kept as history and is not current.
+
 `logrusbox/fleet` is the cross-component project authority and durable project-memory spine for **Fleet**, a Logrus Box product for coordinating AI work across managed computers.
 
 Fleet currently consists of:
